@@ -1,0 +1,17 @@
+export const C = {
+  bg: '#0f172a',
+  card: '#1e293b',
+  cardAlt: '#162032',
+  accent1: '#6366f1',
+  accent2: '#06b6d4',
+  accent3: '#f59e0b',
+  green: '#22c55e',
+  red: '#ef4444',
+  orange: '#f97316',
+  text: '#f1f5f9',
+  muted: '#94a3b8',
+  border: '#334155',
+  inputBg: '#0f172a',
+  white: '#ffffff',
+  purple: '#8b5cf6',
+};
